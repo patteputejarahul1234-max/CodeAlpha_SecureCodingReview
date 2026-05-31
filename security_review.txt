@@ -1,0 +1,39 @@
+SECURE CODING REVIEW REPORT
+
+Application Reviewed:
+vulnerable_app.py
+
+Identified Vulnerabilities:
+
+1. Hardcoded Credentials
+   Risk:
+   Credentials are stored directly in source code.
+
+Impact:
+Attackers who gain access to the code can easily discover login credentials.
+
+Recommendation:
+Store credentials securely using hashed passwords and environment variables.
+
+2. Plain Text Password Comparison
+   Risk:
+   Passwords are compared in plain text.
+
+Impact:
+Sensitive information is exposed and vulnerable to compromise.
+
+Recommendation:
+Use password hashing techniques such as bcrypt.
+
+3. Lack of Input Validation
+   Risk:
+   User input is accepted without validation.
+
+Impact:
+Can lead to unexpected behavior in larger applications.
+
+Recommendation:
+Validate and sanitize all user inputs.
+
+Conclusion:
+The application contains basic security weaknesses commonly found in beginner-level applications. Implementing secure password storage, input validation, and authentication best practices would significantly improve security.
